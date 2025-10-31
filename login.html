@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="logo">KOFA</a></li>
+          <li class="link"><a href="academic.html">Academics</a></li>
+          <li class="link"><a href="application.html">Application</a></li>
+          <li class="link"><a href="request.html">Request Transcript</a></li>
+          <li class="link"><a href="enquiries.html">Enquiries</a></li>
+        </ul>
+        <a href="login.html" class="link">Login</a>
+        <li class="menu-icon">
+          <a href="#"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              height="15px"
+              viewBox="0 -960 960 960"
+              width="18px"
+              fill=" rgb(231, 185, 231)"
+            >
+              <path
+                d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"
+              />
+            </svg>
+          </a>
+        </li>
+      </nav>
+
+      <nav class="navbar2">
+        <ul class="nav-links2">
+          <li class="close-icon">
+            <a href="#"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="15px"
+                viewBox="0 -960 960 960"
+                width="18px"
+                fill=" rgb(231, 185, 231)"
+              >
+                <path
+                  d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li class=""><a href="academic.html">Academics</a></li>
+          <li class=""><a href="application.html">Application</a></li>
+          <li class=""><a href="request.html">Request Transcript</a></li>
+          <li class=""><a href="enquiries.html">Enquiries</a></li>
+          <a href="login.html" class="">Login</a>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="login-form">
+      <h4>LOGIN</h4>
+      <form action="" class="form">
+        <label class="username" for="username">Username or Id</label>
+        <input type="text" id="user" name="username" required /><br /><br />
+        <label class="password" for="password">Password</label>
+        <input type="password" id="pass" name="password" required />
+        <p class="notice">
+          Notice: Username, Ids and Password are case sensitive
+        </p>
+        <br /><br />
+        <button id="btn" type="button">LOGIN</button>
+      </form>
+
+      <p>
+        Don't forget to logout or exit your browser when you're done. If you are
+        having trouble logging in, make sure to enable cookies in your web
+        browser.
+      </p>
+      <p>
+        You don't have an account because you are a fresh student, or your
+        student record has just been created?
+        <a href="#" class="login-link"> Create one here</a>
+      </p>
+      <p>
+        Or simply forgot your student id, applicant id or password?<a
+          href="#"
+          class="login-link"
+          >Request a new password</a
+        >
+      </p>
+      <p>
+        You are student parents and want to monitor study progress of your
+        child?
+        <a href="#" class="login-link">Request a temporary parents password</a>
+      </p>
+      <p>
+        Prerequisite for getting parents access is that you have a valid email
+        address and that this address has been entered by the student into the
+        parents' email address field.
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
